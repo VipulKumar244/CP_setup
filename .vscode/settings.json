@@ -1,0 +1,6 @@
+{
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 300,
+    "task.saveBeforeRun": "always",
+    "terminal.integrated.defaultProfile.windows": "Command Prompt"
+}

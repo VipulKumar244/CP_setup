@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "CP",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/include"
+            ],
+            "defines": [
+                "LOCAL"
+            ],
+            "cppStandard": "c++20"
+        }
+    ],
+    "version": 4
+}
